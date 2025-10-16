@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.mexiti.catphotoapp"
+    namespace = "com.mexiti.dogphotoapp"
     compileSdk = 34
 
     defaultConfig {

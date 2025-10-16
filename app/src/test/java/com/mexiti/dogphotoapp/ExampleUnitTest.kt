@@ -1,4 +1,4 @@
-package com.mexiti.catphotoapp
+package com.mexiti.dogphotoapp
 
 import org.junit.Test
 
